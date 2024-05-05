@@ -1,0 +1,1 @@
+Esta aplicación de consola tiene como finalidad llevar el control de los doctores, pacientes, citas y administradores. Permitiendo dar de alta en los registros, así como visualizar una lista de estos.
