@@ -12,7 +12,7 @@ Para poder configurar y ejecutar el programa, se debe seguir los siguientes paso
 
 ## Crear JAR ejecutable
 
-Para generar un nuev JAR (archivo ejecutable) con el fuente, se debe seguir los siguientes pasos:
+Para generar un nuev JAR (archivo ejecutable) con el código fuente, se debe seguir los siguientes pasos:
 - Instalar Java JDK (si no se tiene aun): https://www.oracle.com/java/technologies/downloads/
 - Instalar IntelliJ Community: https://www.jetbrains.com/es-es/idea/download/?section=windows
 - En el repositorio, seleccionar "v1.0" en el apartado Releases
