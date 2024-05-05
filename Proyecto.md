@@ -37,7 +37,8 @@ Tiener como proposito manejar a los pacientes del sistema, cuenta con los siguie
 - listaPacientes()
   - Este metodo muestra una lista con todos los registros de pacientes.
  
-#### Cita
+
+### Cita
 
 Tiener como proposito manejar a las citas del sistema, cuenta con los siguientes metodos:
 - crearCita()
